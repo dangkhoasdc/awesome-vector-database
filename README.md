@@ -43,6 +43,7 @@ A curated list of awesome works related to high dimensional structure/vector sea
 - [NGT](https://github.com/yahoojapan/NGT)
 - [pgvector](https://github.com/pgvector/pgvector)
 - [Chroma](https://github.com/chroma-core/chroma) - AI memory with semantic, full-text, & regex search
+- [Semurg](https://one.semurg.io/) - memory for AI agents on your own Linux machine; one record can hold a vector, numeric attributes, text and links to other records, and one call finds the nearest vectors that pass your filters
 - [LlamaIndex](https://github.com/jerryjliu/llama_index)
 - [Epsilla](https://github.com/epsilla-cloud/vectordb/tree/main)
 - [jvector](https://github.com/jbellis/jvector)
