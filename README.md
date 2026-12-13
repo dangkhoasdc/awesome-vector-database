@@ -313,6 +313,7 @@ Source: A survey of product quantization.
 - Sun, Ji, et al. "[GaussDB-Vector: A Large-Scale Persistent Real-Time Vector Database for LLM Applications](https://sunji.greatji.com/resource/p2114-li%20(1).pdf)."
 - Zhi, Xiangyu, et al. "[CoTra: Towards Efficient and Scalable Distributed Vector Search with RDMA.](https://dl.acm.org/doi/pdf/10.1145/3786634)" Proceedings of the ACM on Management of Data 4.1 (SIGMOD (2026): 1-27.
 - Wang, Yan, et al. "[LindormVector: A Distributed Vector Engine on a Cloud-Native Multi-Model NoSQL Database.](https://dl.acm.org/doi/epdf/10.1145/3788853.3803088)" Companion of the International Conference on Management of Data. 2026.
+- Zhou, Qihui, et al. "[Hitcher: Efficient GPU-based Vector Search via Cluster-Centric Kernel and Hitch-Ride Ordering](https://doi.org/10.1145/3770854.3780212)." Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2026): 2066-2075.
 
 ## Others
 - [Search Optimization with Query Likelihood Boosting and Two-Level Approximate Search for Edge Devices](https://arxiv.org/abs/2312.07517)
