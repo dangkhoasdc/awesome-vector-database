@@ -23,7 +23,7 @@ A curated list of awesome works related to high dimensional structure/vector sea
 - [SuperDuperDB](https://github.com/SuperDuperDB/superduperdb)
 - [KBD.AI](https://kdb.ai/)
 - [Denser Retriever](https://denser.ai)
-- [Rivestack](https://rivestack.io) — Managed PostgreSQL with pgvector for AI workloads. HNSW indexing, built-in SQL editor with embedding search, free tier available.
+- [Rivestack](https://rivestack.io) — Managed PostgreSQL with pgvector on single-tenant Hetzner servers in Germany, Finland, the US and Singapore. Point-in-time recovery, optional automatic failover, monthly pricing in euros.
 
 ## Comparisons
 - [From Vespa](https://cloud.vespa.ai/feature-comparison.html)
